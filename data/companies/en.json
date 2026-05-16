@@ -1,0 +1,36 @@
+[
+  {
+    "id": "lambordi-studio",
+    "title": "Lambordi Studio",
+    "subtitle": "Architecture & Interior",
+    "tag": "Construction",
+    "description": "Portfolio of our sub-company specializing in prestigious interior construction and architecture. Leveraging AI for project management to ensure precise and accurate building execution.",
+    "image": "https://lambordi.com/logo/logoalter.webp",
+    "accent": "indigo",
+    "index": "01",
+    "icon": "◈",
+    "url": "https://studio.lambordi.com/en/"
+  },
+  {
+    "id": "lambordi-auto",
+    "title": "Lambordi Auto",
+    "subtitle": "Luxury & Supercar",
+    "tag": "Automotive",
+    "description": "Portfolio of our sub-company curating luxury vehicles and supercars. Operations powered by AI integration for transparent finance systems and vehicle valuation.",
+    "image": "https://images.unsplash.com/photo-1544636331-e26879cd4d9b?w=900&q=80",
+    "accent": "purple",
+    "index": "02",
+    "icon": "◉"
+  },
+  {
+    "id": "rasio-ai",
+    "title": "Rasio AI",
+    "subtitle": "Data & Intelligence",
+    "tag": "Technology",
+    "description": "Central hub for data and operations. We provide AI solutions for digital strategy optimization and internal workflow efficiency to support the entire ecosystem.",
+    "image": "https://images.unsplash.com/photo-1677442135703-1787eea5ce01?w=900&q=80",
+    "accent": "indigo",
+    "index": "03",
+    "icon": "◎"
+  }
+]

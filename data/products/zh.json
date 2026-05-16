@@ -1,0 +1,72 @@
+[
+  {
+    "id": 1,
+    "name": "AI自动化系统",
+    "price": "从$49.99/月起",
+    "score": 95,
+    "image": "https://images.unsplash.com/photo-1677442136019-21780ecad995?q=80&w=1600"
+  },
+  {
+    "id": 2,
+    "name": "云基础设施",
+    "price": "可扩展",
+    "score": 93,
+    "image": "https://images.unsplash.com/photo-1451187580459-43490279c0fa?q=80&w=1600"
+  },
+  {
+    "id": 3,
+    "name": "机器学习引擎",
+    "price": "自定义解决方案",
+    "score": 96,
+    "image": "https://images.unsplash.com/photo-1555949963-aa79dcee981c?q=80&w=1600"
+  },
+  {
+    "id": 4,
+    "name": "数据分析平台",
+    "price": "企业级",
+    "score": 92,
+    "image": "https://images.unsplash.com/photo-1551288049-bebda4e38f71?q=80&w=1600"
+  },
+  {
+    "id": 5,
+    "name": "工作流自动化",
+    "price": "最大效率",
+    "score": 94,
+    "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?q=80&w=1600"
+  },
+  {
+    "id": 6,
+    "name": "API集成",
+    "price": "-",
+    "score": 88,
+    "image": "https://images.unsplash.com/photo-1558494949-ef010cbdcc31?q=80&w=1600"
+  },
+  {
+    "id": 7,
+    "name": "云存储",
+    "price": "-",
+    "score": 87,
+    "image": "https://images.unsplash.com/photo-1544197150-b99a580bb7a8?q=80&w=1600"
+  },
+  {
+    "id": 8,
+    "name": "AI聊天机器人",
+    "price": "-",
+    "score": 91,
+    "image": "https://images.unsplash.com/photo-1676299081847-824916de030a?q=80&w=1600"
+  },
+  {
+    "id": 9,
+    "name": "自动化工具",
+    "price": "-",
+    "score": 89,
+    "image": "https://images.unsplash.com/photo-1581090700227-1e37b190418e?q=80&w=1600"
+  },
+  {
+    "id": 10,
+    "name": "大数据处理",
+    "price": "-",
+    "score": 90,
+    "image": "https://images.unsplash.com/photo-1504384308090-c894fdcc538d?q=80&w=1600"
+  }
+]

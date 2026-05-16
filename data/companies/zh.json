@@ -1,0 +1,35 @@
+[
+  {
+    "id": "lambordi-studio",
+    "title": "兰博迪工作室",
+    "subtitle": "建筑与室内设计",
+    "tag": "建筑工程",
+    "description": "我们专注于高端室内建筑和建筑设计的子公司作品集。利用人工智能进行项目管理，确保施工精确无误。",
+    "image": "https://lambordi.com/logo/logoalter.webp",
+    "accent": "indigo",
+    "index": "01",
+    "icon": "◈"
+  },
+  {
+    "id": "lambordi-auto",
+    "title": "兰博迪汽车",
+    "subtitle": "豪华与超级跑车",
+    "tag": "汽车",
+    "description": "我们 curated 豪华车辆和超级跑车的子公司作品集。运营由人工智能集成支持，实现透明的金融系统和车辆估值。",
+    "image": "https://images.unsplash.com/photo-1544636331-e26879cd4d9b?w=900&q=80",
+    "accent": "purple",
+    "index": "02",
+    "icon": "◉"
+  },
+  {
+    "id": "rasio-ai",
+    "title": "Rasio AI",
+    "subtitle": "数据与智能",
+    "tag": "科技",
+    "description": "数据和运营的中心枢纽。我们提供人工智能解决方案，优化数字战略和内部工作流程效率，以支持整个生态系统。",
+    "image": "https://images.unsplash.com/photo-1677442135703-1787eea5ce01?w=900&q=80",
+    "accent": "indigo",
+    "index": "03",
+    "icon": "◎"
+  }
+]

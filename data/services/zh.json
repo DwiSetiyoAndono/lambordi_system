@@ -1,0 +1,47 @@
+[
+  {
+    "id": 1,
+    "title": "智能商业解决方案",
+    "subtitle": "商业智能与自动化",
+    "description": "基于数据和AI的解决方案，帮助企业做出更明智、更高效的决策。",
+    "icon": "🧠",
+    "rgb": "99,102,241",
+    "variant": "featured"
+  },
+  {
+    "id": 2,
+    "title": "学术转型",
+    "subtitle": "未来教育与学习科技",
+    "description": "用于将现代教育转变为更具互动性体验的平台和技术。",
+    "icon": "🎓",
+    "rgb": "139,92,246",
+    "variant": "standard"
+  },
+  {
+    "id": 3,
+    "title": "社交媒体管理",
+    "subtitle": "社交智能与数字营销",
+    "description": "最大化数字存在感和品牌互动的策略和工具。",
+    "icon": "🌐",
+    "rgb": "168,85,247",
+    "variant": "standard"
+  },
+  {
+    "id": 4,
+    "title": "区块链解决方案",
+    "subtitle": "Web3与去中心化技术",
+    "description": "实施区块链技术以保障企业安全和透明度。",
+    "icon": "⛓️",
+    "rgb": "59,130,246",
+    "variant": "compact"
+  },
+  {
+    "id": 5,
+    "title": "软件开发",
+    "subtitle": "定制开发与技术解决方案",
+    "description": "根据您独特的业务需求量身定制的软件开发服务。",
+    "icon": "💻",
+    "rgb": "236,72,153",
+    "variant": "compact"
+  }
+]

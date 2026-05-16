@@ -1,0 +1,47 @@
+[
+  {
+    "id": 1,
+    "title": "Smart Business Solution",
+    "subtitle": "Business Intelligence & Automation",
+    "description": "Solusi berbasis data dan AI untuk membantu bisnis membuat keputusan lebih cerdas dan efisien.",
+    "icon": "🧠",
+    "rgb": "99,102,241",
+    "variant": "featured"
+  },
+  {
+    "id": 2,
+    "title": "Academic Transformation",
+    "subtitle": "Future Education & Learning Tech",
+    "description": "Platform dan teknologi untuk transformasi pendidikan modern yang lebih interaktif.",
+    "icon": "🎓",
+    "rgb": "139,92,246",
+    "variant": "standard"
+  },
+  {
+    "id": 3,
+    "title": "Social Media Management",
+    "subtitle": "Social Intelligence & Digital Marketing",
+    "description": "Strategi dan tools untuk memaksimalkan kehadiran digital dan engagement brand Anda.",
+    "icon": "🌐",
+    "rgb": "168,85,247",
+    "variant": "standard"
+  },
+  {
+    "id": 4,
+    "title": "Blockchain Solution",
+    "subtitle": "Web3 & Decentralized Tech",
+    "description": "Implementasi teknologi blockchain untuk keamanan dan transparansi bisnis.",
+    "icon": "⛓️",
+    "rgb": "59,130,246",
+    "variant": "compact"
+  },
+  {
+    "id": 5,
+    "title": "Software Development",
+    "subtitle": "Custom Development & Tech Solutions",
+    "description": "Pengembangan software custom yang disesuaikan dengan kebutuhan unik bisnis Anda.",
+    "icon": "💻",
+    "rgb": "236,72,153",
+    "variant": "compact"
+  }
+]

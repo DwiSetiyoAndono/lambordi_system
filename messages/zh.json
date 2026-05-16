@@ -1,0 +1,563 @@
+{
+  "nav": {
+    "about": "关于",
+    "ecosystem": "生态系统",
+    "services": "服务",
+    "products": "产品",
+    "contact": "联系我们",
+    "explore": "浏览生态系统",
+    "ask_ai": "咨询 AI"
+  },
+  "lang": {
+    "indonesian": "Bahasa Indonesia",
+    "english": "English",
+    "chinese": "中文"
+  },
+  "homeCta": {
+    "title": "准备好扩展您的业务了吗？",
+    "description": "加入 Lambordi 生态系统，开启真正的数字化转型。",
+    "button": "联系我们"
+  },
+  "hero": {
+    "eyebrow": "集成技术生态系统",
+    "title": "使用集成的技术生态系统扩展您的业务。",
+    "description": "加入Lambordi生态系统，AI、软件和数字战略在这里协调工作，将您的业务提升到新的水平。",
+    "counter-products": {
+      "label": "产品",
+      "value": "10K+"
+    },
+    "counter-accuracy": {
+      "label": "准确率",
+      "value": "99%"
+    },
+    "counter-live": {
+      "label": "实时",
+      "value": "24/7"
+    },
+    "cta": {
+      "start": "开始",
+      "explore": "浏览生态系统"
+    },
+    "scroll": {
+      "title1": "科技重塑",
+      "title2": "商业未来",
+      "subtitle": "领先的创新解决方案，驱动企业在数字时代持续领先"
+    },
+    "stats": {
+      "badge": "行业领导者信赖",
+      "title": "经过验证的结果，",
+      "highlight": "可衡量的影响",
+      "footer": "滚动以探索我们的生态系统"
+    }
+  },
+  "about": {
+    "eyebrow": "生態系統",
+    "title": "探索",
+    "highlight": "LAMBORDI 生態系統",
+    "description": "我們互聯的技術服務，旨在實現一個目標——您的業務成長。",
+    "footer": "Lambordi Group"
+  },
+  "services": {
+    "badge": "集成技术生态系统",
+    "title": "我们的核心",
+    "highlight": "支柱",
+    "description": "五大集成技术支柱，全面支持您的业务增长。",
+    "cta": "咨询您的需求",
+    "ctaSubtext": "我们的专家团队随时准备帮助您的数字化业务转型"
+  },
+  "aboutPage": {
+    "hero": {
+      "eyebrow": "我们的故事",
+      "title": "构建未来的",
+      "highlight": "数字生态系统",
+      "description": "我们构建互联的技术生态系统，推动企业更快、更智能、更高效地成长 —  一切都在一个集成平台中实现。",
+      "cta": "探索生态系统",
+      "ctaSecondary": "联系我们"
+    },
+    "stats": [
+      { "value": "50+", "label": "活跃项目" },
+      { "value": "99%", "label": "客户满意度" },
+      { "value": "5", "label": "技术支柱" },
+      { "value": "24/7", "label": "系统正常运行" }
+    ],
+    "visionMission": {
+      "eyebrow": "愿景与使命",
+      "visionTitle": "愿景",
+      "visionDesc": "成为印度尼西亚领先的技术生态系统 — 商业与数字创新通过真实协作融合，实现智能增长。",
+      "missionTitle": "使命",
+      "missionDesc": "我们致力于确保每个企业都能获得最佳技术。从AI、定制软件到区块链 — 一切都在一个透明高效的生态系统中。"
+    },
+    "pillars": {
+      "eyebrow": "核心支柱",
+      "title": "我们的核心",
+      "highlight": "技术支柱",
+      "description": "五大集成技术支柱，是Lambordi生态系统增长的基础。",
+      "items": [
+        { "title": "智能商业解决方案", "subtitle": "商业智能", "description": "业务流程自动化和数据分析，实现最大盈利能力。", "icon": "🧠" },
+        { "title": "学术转型", "subtitle": "未来教育", "description": "面向教育机构的AI学习助手和学术个性化。", "icon": "🎓" },
+        { "title": "社交媒体管理", "subtitle": "社交智能", "description": "数据驱动的品牌战略和数字内容管理。", "icon": "🌐" },
+        { "title": "软件开发", "subtitle": "开发", "description": "集成定制系统基础设施（CRM、ERP、Web和App）。", "icon": "💻" },
+        { "title": "区块链解决方案", "subtitle": "Web3", "description": "通过智能合约技术实现交易安全和数据透明度。", "icon": "🔗" }
+      ]
+    },
+    "portfolio": {
+      "eyebrow": "生态系统投资组合",
+      "title": "我们的",
+      "highlight": "旗舰公司",
+      "items": [
+        {
+          "category": "智能与运营",
+          "title": "人工智慧比率",
+          "description": "人工智慧比率 是Lambordi生态系统中的主要技术开发中心。人工智慧比率 负责开发智能解决方案和自动化，强化其他业务支柱。",
+          "features": ["AI研究与开发", "预测数据建模", "企业自动化中枢"],
+          "cta": "探索 人工智慧比率"
+        },
+        {
+          "category": "建筑与施工",
+          "title": "隆巴迪 工作室",
+          "description": "室内建设和标志性建筑的卓越投资组合。我们整合基于AI的项目管理，确保准确、按时、高质量的成果。",
+          "features": ["定制住宅设计", "商业与企业建设", "智能项目管理中枢"],
+          "cta": "访问工作室"
+        },
+        {
+          "category": "豪华汽车",
+          "title": "隆巴迪汽車",
+          "description": "豪华车辆和超跑策展的专属投资组合。由自动估值系统和数字财务工作流支持，确保每笔交易的透明度。",
+          "features": ["豪华与超跑采购", "AI驱动的市场价格分析", "自动化财务工作流"],
+          "cta": "了解更多"
+        }
+      ]
+    },
+    "team": {
+      "eyebrow": "领导团队",
+      "title": "遇见",
+      "highlight": "我们的愿景家",
+      "description": "由致力于在数字生态系统中推动创新和客户成功的行业专家指导。",
+      "members": [
+        { "name": "John De", "role": "创始人兼愿景家", "image": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=400&h=400&fit=crop" },
+        { "name": "Sarah Amelia", "role": "首席执行官", "image": "https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=400&h=400&fit=crop" },
+        { "name": "David Kurniawan", "role": "首席技术官", "image": "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=400&h=400&fit=crop" },
+        { "name": "Budi Santoso", "role": "首席专员", "image": "https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=400&h=400&fit=crop" }
+      ]
+    }
+  },
+  "ecosystemPage": {
+    "hero": {
+      "title": "LAMBORDI 生态系统",
+      "description": "三个集成业务单元协同工作，为您的业务增长提供全面的技术解决方案。"
+    },
+    "products": [
+      { "title": "AI商业分析", "link": "#companies", "thumbnail": "/images/ecosystem/rasio-ai.png" },
+      { "title": "室内建筑", "link": "#companies", "thumbnail": "/images/ecosystem/studio.png" },
+      { "title": "豪华汽车策展", "link": "#companies", "thumbnail": "/images/ecosystem/auto.png" },
+      { "title": "预测建模", "link": "#companies", "thumbnail": "/images/ecosystem/ai-analytics.png" },
+      { "title": "区块链解决方案", "link": "#companies", "thumbnail": "/images/ecosystem/blockchain.png" },
+      { "title": "社交智能", "link": "#companies", "thumbnail": "/images/ecosystem/social.png" },
+      { "title": "智能自动化", "link": "#companies", "thumbnail": "/images/ecosystem/rasio-ai.png" },
+      { "title": "项目管理", "link": "#companies", "thumbnail": "/images/ecosystem/studio.png" },
+      { "title": "AI车辆估值", "link": "#companies", "thumbnail": "/images/ecosystem/auto.png" },
+      { "title": "数据管道", "link": "#companies", "thumbnail": "/images/ecosystem/ai-analytics.png" },
+      { "title": "DeFi集成", "link": "#companies", "thumbnail": "/images/ecosystem/blockchain.png" },
+      { "title": "内容策略", "link": "#companies", "thumbnail": "/images/ecosystem/social.png" },
+      { "title": "企业AI", "link": "#companies", "thumbnail": "/images/ecosystem/rasio-ai.png" },
+      { "title": "设计渲染", "link": "#companies", "thumbnail": "/images/ecosystem/studio.png" },
+      { "title": "车队管理", "link": "#companies", "thumbnail": "/images/ecosystem/auto.png" }
+    ],
+    "companies": [
+      {
+        "title": "隆巴迪 工作室",
+        "description": "隆巴迪 工作室 是专注于室内建设和标志性建筑的业务单元。我们将AI技术融入项目管理，确保 setiap 建设细节都以高精度执行。",
+        "image": "https://lambordi.com/logo/logoalter.webp",
+        "color": "#0066FF",
+        "features": ["AI驱动的项目管理", "室内设计与建筑", "精密施工", "质量保证体系"],
+        "cta": "了解更多"
+      },
+      {
+        "title": "隆巴迪汽車",
+        "description": "隆巴迪汽車 提供豪华车辆和超跑策展的高端体验。通过AI集成，我们提供透明准确的价格估值和高效的融资流程。",
+        "image": "https://images.unsplash.com/photo-1544636331-e26879cd4d9b?w=900&q=80",
+        "color": "#A3E635",
+        "features": ["AI估值系统", "豪华车辆策展", "透明融资", "高端售后服务"],
+        "cta": "了解更多"
+      },
+      {
+        "title": "人工智慧比率",
+        "description": "人工智慧比率 是推动整个Lambordi生态系统的技术创新中心。我们开发尖端的AI解决方案，用于数据分析、业务流程自动化和数字策略优化。",
+        "image": "https://images.unsplash.com/photo-1677442135703-1787eea5ce01?w=900&q=80",
+        "color": "#FF6B35",
+        "features": ["商业智能与分析", "流程自动化", "数字策略优化", "定制AI解决方案"],
+        "cta": "了解更多"
+      }
+    ],
+    "cta": {
+      "title": "准备好加入我们的生态系统了吗？",
+      "description": "联系我们进行免费咨询，了解Lambordi生态系统如何支持您的业务增长。",
+      "button": "联系我们"
+    }
+  },
+  "servicesPage": {
+    "hero": {
+      "title": "我们的服务",
+      "description": "从人工智能到区块链，五个整合的技术支柱全面支持您的业务增长。"
+    },
+    "pillars": [
+      {
+        "id": 1,
+        "title": "智能业务解决方案",
+        "subtitle": "商业智能与自动化",
+        "description": "基于数据和AI的解决方案，帮助企业做出更明智和高效的决策。",
+        "fullDescription": "我们提供商业智能和自动化解决方案，利用AI的强大功能深入分析您的业务 data。从销售预测到工作流自动化，每个功能都旨在显著提高盈利能力和运营效率。",
+        "color": "#0066FF",
+        "features": [
+          "AI驱动的数据分析",
+          "销售预测",
+          "自动化业务工作流",
+          "实时性能仪表板",
+          "自定义报告生成"
+        ]
+      },
+      {
+        "id": 2,
+        "title": "学术转型",
+        "subtitle": "未来教育与学习科技",
+        "description": "为更具互动性的现代教育转型提供平台和技术。",
+        "fullDescription": "利用专为学术机构设计的AI技术转变教育界。从学校到大学，我们通过先进的个性化和自动化系统帮助提高教学质量。",
+        "color": "#FF6B35",
+        "features": [
+          "AI学习助手",
+          "自动作文和作业检查器",
+          "个性化学习路径",
+          "智能LMS集成",
+          "分析与进度跟踪"
+        ]
+      },
+      {
+        "id": 3,
+        "title": "社交媒体管理",
+        "subtitle": "社交智能与数字营销",
+        "description": "最大化您的数字化存在感和品牌参与度的策略和工具。",
+        "fullDescription": "在所有数字平台上专业管理您的品牌。通过基于数据的内容策略、自动发帖时间表和准确的性能报告，我们帮助您产生可衡量的线索和参与度。",
+        "color": "#FF69B4",
+        "features": [
+          "内容策略与规划",
+          "AI驱动的字幕生成",
+          "多平台排期",
+          "性能分析",
+          "竞争对手分析"
+        ]
+      },
+      {
+        "id": 4,
+        "title": "区块链解决方案",
+        "subtitle": "Web3与去中心化技术",
+        "description": "为企业安全和透明度实施区块链技术。",
+        "fullDescription": "使用下一代区块链技术实现交易安全和数据透明。从智能合约到供应链跟踪，一切都在去中心化系统中安全可靠地记录。",
+        "color": "#A3E635",
+        "features": [
+          "智能合约开发",
+          "代币和NFT解决方案",
+          "供应链透明度",
+          "安全钱包集成",
+          "区块链咨询"
+        ]
+      },
+      {
+        "id": 5,
+        "title": "软件开发",
+        "subtitle": "定制开发与技术解决方案",
+        "description": "根据您独特的业务需求量身定制的定制软件开发。",
+        "fullDescription": "构建完美契合您业务需求的定制系统。网站、移动应用、CRM、ERP — 我们从规划到成为一个集成的现代业务管理系统，包揽一切。",
+        "color": "#8B5CF6",
+        "features": [
+          "定制Web开发",
+          "移动应用（iOS与Android）",
+          "CRM与ERP系统",
+          "API开发与集成",
+          "云基础设施设置"
+        ]
+      }
+    ],
+    "cta": {
+      "title": "需要定制解决方案？",
+      "description": "每个企业都是独一无二的。联系我们讨论您的具体需求并找到合适的解决方案。",
+      "button": "与我们的团队讨论"
+    }
+  },
+  "productsPage": {
+    "hero": {
+      "title": "我们的产品",
+      "description": "满足每项业务需求的全面产品解决方案，从AI自动化到定制软件开发。"
+    },
+    "items": [
+      {
+        "title": "智能业务解决方案 (RASIO AI)",
+        "description": "Rasio AI的旗舰产品，可显著提高盈利能力和运营效率。我们通过智能数据分析帮助您自动化复杂的业务流程。",
+        "features": [
+          "AI聊天机器人和营销助手",
+          "销售预测和数据分析器",
+          "智能自动化工作流",
+          "实时业务仪表板",
+          "自定义集成API"
+        ],
+        "cta": "立即开始",
+        "pricing": "定制",
+        "color": "#0066FF"
+      },
+      {
+        "title": "学术转型",
+        "description": "利用专为学校和校园设计的AI技术转变教育机构。帮助通过个性化系统和学术自动化提高教学质量。",
+        "features": [
+          "AI学习助手和作文检查器",
+          "自动测验生成器",
+          "智能LMS和个性化引擎",
+          "学生进度分析",
+          "机构仪表板"
+        ],
+        "cta": "查看平台",
+        "pricing": "按机构",
+        "color": "#FF6B35"
+      },
+      {
+        "title": "社交媒体管理",
+        "description": "在所有数字平台上专业管理您的品牌。基于数据的内容策略、自动发布时间表和准确的绩效报告，以产生可衡量的线索。",
+        "features": [
+          "内容规划专家和字幕AI",
+          "自动排期器和洞察分析",
+          "广告绩效追踪器",
+          "竞争对手监控",
+          "月度绩效报告"
+        ],
+        "cta": "管理您的品牌",
+        "pricing": "每月",
+        "color": "#FF69B4"
+      },
+      {
+        "title": "区块链解决方案",
+        "description": "使用下一代区块链技术实现交易安全和数据透明度。从智能合约到供应链 — 一切都被记录、可靠且安全。",
+        "features": [
+          "智能合约和代币仪表板",
+          "NFT市场系统",
+          "钱包和供应链集成",
+          "区块链咨询",
+          "安全审计"
+        ],
+        "cta": "探索解决方案",
+        "pricing": "基于项目",
+        "color": "#A3E635"
+      },
+      {
+        "title": "软件开发",
+        "description": "构建完全适合您业务需求的定制系统。网站、移动应用程序、CRM、ERP — 我们从头开始处理一切，直到成为现代业务管理系统。",
+        "features": [
+          "网站构建器和移动应用",
+          "CRM系统和ERP仪表板",
+          "API集成中心",
+          "云基础设施",
+          "维护和支持"
+        ],
+        "cta": "讨论项目",
+        "pricing": "定制",
+        "color": "#8B5CF6"
+      }
+    ],
+    "detailTitle": "产品详情",
+    "cta": {
+      "title": "不确定哪种产品适合您？",
+      "description": "与我们的团队讨论您的业务需求。我们将帮助您找到最合适的解决方案。",
+      "button": "免费咨询"
+    }
+  },
+  "footer": {
+    "description": "一个集成的技术生态系统，通过人工智能、软件和未来的数字战略来扩展您的业务。",
+    "ecosystem": {
+      "title": "生态系统",
+      "links": [
+        { "label": "Rasio AI", "href": "/ecosystem" },
+        { "label": "Lambordistudio", "href": "/ecosystem" },
+        { "label": "Lambordi Auto", "href": "/ecosystem" }
+      ]
+    },
+    "services": {
+      "title": "服务",
+      "links": [
+        { "label": "商业智能", "href": "/services" },
+        { "label": "学术转型", "href": "/services" },
+        { "label": "社交媒体", "href": "/services" },
+        { "label": "区块链解决方案", "href": "/services" },
+        { "label": "软件开发", "href": "/services" }
+      ]
+    },
+    "company": {
+      "title": "公司",
+      "links": [
+        { "label": "关于我们", "href": "/about" },
+        { "label": "产品", "href": "/products" },
+        { "label": "联系我们", "href": "/contact" }
+      ]
+    },
+    "copyright": "版权所有。",
+    "privacy": "隐私政策",
+    "terms": "条款与条件"
+  },
+  "faqTestimonials": {
+    "faq": {
+      "badge": "常见问题",
+      "title": "常见问题解答",
+      "description": "关于我们平台您需要了解的一切。",
+      "items": [
+        {
+          "id": "1",
+          "title": "Origin UI 有什么不同之处？",
+          "content": "Origin UI 专注于开发者体验和性能。采用 TypeScript 构建，提供出色的类型安全性，遵循可访问性标准，并提供定期更新的全面文档。"
+        },
+        {
+          "id": "2",
+          "title": "我该如何自定义组件？",
+          "content": "使用我们的 CSS 变量进行全局样式设置，或使用 className 和 style 属性进行特定组件的更改。我们开箱即用地支持 CSS 模块、Tailwind 和暗黑模式。"
+        },
+        {
+          "id": "3",
+          "title": "Origin UI 是否经过性能优化？",
+          "content": "Yes, with tree-shaking, code splitting, and minimal runtime overhead. Most components are under 5KB gzipped."
+        },
+        {
+          "id": "4",
+          "title": "组件的可访问性如何？",
+          "content": "所有组件均遵循 WAI-ARIA 标准，具有适当的 ARIA 属性、键盘导航和屏幕阅读器支持。定期测试确保与 NVDA、VoiceOver 和 JAWS 的兼容性。"
+        }
+      ]
+    },
+    "testimonials": [
+      {
+        "text": "这款 ERP 彻底改变了我们的运营，简化了财务和库存管理. 云端平台让我们即使在远程办公时也能保持高效。",
+        "image": "https://randomuser.me/api/portraits/women/1.jpg",
+        "name": "Briana Patton",
+        "role": "运营经理"
+      },
+      {
+        "text": "这款 ERP 的实施过程既顺利又快速。可定制且用户友好的界面让团队培训变得毫不费力。",
+        "image": "https://randomuser.me/api/portraits/men/2.jpg",
+        "name": "Bilal Ahmed",
+        "role": "IT 经理"
+      },
+      {
+        "text": "支持团队非常出色，引导我们完成设置并提供持续协助，确保我们满意。",
+        "image": "https://randomuser.me/api/portraits/women/3.jpg",
+        "name": "Saman Malik",
+        "role": "客户支持负责人"
+      },
+      {
+        "text": "这款 ERP 的无缝集成增强了我们的业务运营和效率。因其直观的界面，强烈推荐。",
+        "image": "https://randomuser.me/api/portraits/men/4.jpg",
+        "name": "Omar Raza",
+        "role": "首席执行官"
+      },
+      {
+        "text": "其强大的功能和快速的支持改变了我们的工作流程，使我们的效率显著提高。",
+        "image": "https://randomuser.me/api/portraits/women/5.jpg",
+        "name": "Zainab Hussain",
+        "role": "项目经理"
+      },
+      {
+        "text": "顺利的实施超出了预期。它简化了流程，提高了整体业务绩效。",
+        "image": "https://randomuser.me/api/portraits/women/6.jpg",
+        "name": "Aliza Khan",
+        "role": "业务分析师"
+      },
+      {
+        "text": "我们的业务功能通过用户友好的设计和积极的客户反馈得到了改善。",
+        "image": "https://randomuser.me/api/portraits/men/7.jpg",
+        "name": "Farhan Siddiqui",
+        "role": "市场总监"
+      },
+      {
+        "text": "他们提供的解决方案超出了预期，理解我们的需求并增强了我们的运营。",
+        "image": "https://randomuser.me/api/portraits/women/8.jpg",
+        "name": "Sana Sheikh",
+        "role": "销售经理"
+      },
+      {
+        "text": "使用这款 ERP 后，我们的在线存在感和转化率显著提高，助力了业务发展。",
+        "image": "https://randomuser.me/api/portraits/men/9.jpg",
+        "name": "Hassan Ali",
+        "role": "电子商务经理"
+      }
+    ]
+  },
+  "trustedClients": {
+    "title": "深受行业领导者信赖",
+    "description": "与有远见的公司合作，共建未来。"
+  },
+  "ai": {
+    "title": "Lambo AI",
+    "status": "在线助手",
+    "welcome": "欢迎来到 Lambordi！我是您的虚拟助手。今天有什么我可以帮您了解我们的产品或技术生态系统的吗？",
+    "placeholder": "输入您的消息...",
+    "footer": "由 Lambordi 智能提供支持",
+    "prompts": {
+      "products": "Lambordi 有哪些产品？",
+      "integration": "如何集成 AI？",
+      "pillars": "关于技术支柱",
+      "contact": "联系专家团队"
+    }
+  },
+  "contactPage": {
+    "title": "联系我们",
+    "description": "有问题或想讨论项目？请通过下方的表格联系我们，我们的团队将通过 WhatsApp 给您回复。",
+    "info": {
+      "phone": "电话 / WhatsApp",
+      "email": "电子邮件",
+      "location": "地点"
+    },
+    "form": {
+      "nameLabel": "您的姓名",
+      "namePlaceholder": "张三",
+      "emailLabel": "电子邮件地址",
+      "emailPlaceholder": "zhangsan@example.com",
+      "subjectLabel": "主题",
+      "subjectPlaceholder": "我们能为您提供什么帮助？",
+      "messageLabel": "留言",
+      "messagePlaceholder": "告诉我们您的项目或咨询内容...",
+      "submitButton": "通过 WhatsApp 发送"
+    }
+  },
+  "client": {
+    "eyebrow": "集成",
+    "title": "连接您喜爱的工具",
+    "description": "Lambordi 生态系统旨在与全球领先的各种技术平台无缝协作。"
+  },
+  "products2": {
+    "items": [
+      {
+        "id": "smart-business",
+        "title": "SMART BUSINESS SOLUTION (RASIO AI)",
+        "description": "通过智能数据分析和AI自动化，显著提高盈利能力和运营效率。"
+      },
+      {
+        "id": "academic-transformation",
+        "title": "ACADEMIC TRANSFORMATION",
+        "description": "面向现代教育转型和个性化学习系统的AI技术。"
+      },
+      {
+        "id": "social-media",
+        "title": "SOCIAL MEDIA MANAGEMENT",
+        "description": "基于数据的内容策略和自动发布计划，助力专业品牌管理。"
+      },
+      {
+        "id": "creative-studio",
+        "title": "CREATIVE STUDIO & DESIGN",
+        "description": "视觉资产制作、品牌塑造和创意设计，强化您的品牌形象。"
+      },
+      {
+        "id": "blockchain-solution",
+        "title": "BLOCKCHAIN SOLUTION",
+        "description": "利用新一代区块链技术实现交易安全和数据透明度。"
+      },
+      {
+        "id": "software-development",
+        "title": "SOFTWARE DEVELOPMENT",
+        "description": "构建定制数字生态系统（网站和移动应用），满足您的业务需求。"
+      }
+    ]
+  }
+}

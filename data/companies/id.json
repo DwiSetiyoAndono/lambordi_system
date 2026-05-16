@@ -1,0 +1,35 @@
+[
+  {
+    "id": "lambordi-studio",
+    "title": "Lambordi Studio",
+    "subtitle": "Architecture & Interior",
+    "tag": "Konstruksi",
+    "description": "Portofolio sub-company dalam konstruksi interior dan arsitektur prestisius. Menggunakan AI untuk manajemen proyek guna memastikan presisi pembangunan yang akurat.",
+    "image": "https://lambordi.com/logo/logoalter.webp",
+    "accent": "indigo",
+    "index": "01",
+    "icon": "◈"
+  },
+  {
+    "id": "lambordi-auto",
+    "title": "Lambordi Auto",
+    "subtitle": "Luxury & Supercar",
+    "tag": "Otomotif",
+    "description": "Portofolio sub-company dalam kurasi kendaraan luxury dan supercar. Operasionalnya didukung oleh integrasi AI untuk sistem finance dan valuasi harga yang transparan.",
+    "image": "https://images.unsplash.com/photo-1544636331-e26879cd4d9b?w=900&q=80",
+    "accent": "purple",
+    "index": "02",
+    "icon": "◉"
+  },
+  {
+    "id": "rasio-ai",
+    "title": "Rasio AI",
+    "subtitle": "Data & Intelligence",
+    "tag": "Teknologi",
+    "description": "Pusat kendali data dan operasional. Kami menyediakan solusi AI untuk optimasi strategi digital dan efisiensi alur kerja internal guna mendukung seluruh ekosistem.",
+    "image": "https://images.unsplash.com/photo-1677442135703-1787eea5ce01?w=900&q=80",
+    "accent": "indigo",
+    "index": "03",
+    "icon": "◎"
+  }
+]

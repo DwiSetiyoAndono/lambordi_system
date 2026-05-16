@@ -1,0 +1,563 @@
+{
+  "nav": {
+    "about": "ABOUT",
+    "ecosystem": "ECOSYSTEM",
+    "services": "SERVICES",
+    "products": "PRODUCTS",
+    "contact": "CONTACT US",
+    "explore": "EXPLORE ECOSYSTEM",
+    "ask_ai": "ASK AI"
+  },
+  "lang": {
+    "indonesian": "Bahasa Indonesia",
+    "english": "English",
+    "chinese": "中文"
+  },
+  "homeCta": {
+    "title": "READY TO SCALE YOUR BUSINESS?",
+    "description": "Join the Lambordi ecosystem and start a real digital transformation.",
+    "button": "Contact Us"
+  },
+  "hero": {
+    "eyebrow": "Integrated Technology Ecosystem",
+    "title": "scale your business with an integrated technology ecosystem.",
+    "description": "Join the Lambordi ecosystem — where AI, software, and digital strategy work in harmony to take your business to the next level.",
+    "counter-products": {
+      "label": "Products",
+      "value": "10K+"
+    },
+    "counter-accuracy": {
+      "label": "Accuracy",
+      "value": "99%"
+    },
+    "counter-live": {
+      "label": "Live",
+      "value": "24/7"
+    },
+    "cta": {
+      "start": "Get Started",
+      "explore": "Explore Ecosystem"
+    },
+    "scroll": {
+      "title1": "Technology that Transforms",
+      "title2": "The Future of Business",
+      "subtitle": "Innovative solutions to accelerate your company's growth in the digital era"
+    },
+    "stats": {
+      "badge": "Trusted by Industry Leaders",
+      "title": "Proven Results",
+      "highlight": "Measurable Impact",
+      "footer": "Scroll to explore our ecosystem"
+    }
+  },
+  "about": {
+    "eyebrow": "ECOSYSTEM",
+    "title": "EXPLORE",
+    "highlight": "LAMBORDI ECOSYSTEM",
+    "description": "Our interconnected technology services, designed for one goal — your business growth.",
+    "footer": "Lambordi Group"
+  },
+  "services": {
+    "badge": "Integrated Technology Ecosystem",
+    "title": "Our Main",
+    "highlight": "Pillars",
+    "description": "Five integrated technology pillars that support your business growth comprehensively.",
+    "cta": "Consult Your Needs",
+    "ctaSubtext": "Our expert team is ready to help your digital business transformation"
+  },
+  "aboutPage": {
+    "hero": {
+      "eyebrow": "Our Story",
+      "title": "Building the Future of",
+      "highlight": "Digital Ecosystems",
+      "description": "We build interconnected technology ecosystems that drive businesses to grow faster, smarter, and more efficiently — all in one integrated platform.",
+      "cta": "Explore Ecosystem",
+      "ctaSecondary": "Contact Us"
+    },
+    "stats": [
+      { "value": "50+", "label": "Active Projects" },
+      { "value": "99%", "label": "Client Satisfaction" },
+      { "value": "5", "label": "Technology Pillars" },
+      { "value": "24/7", "label": "System Uptime" }
+    ],
+    "visionMission": {
+      "eyebrow": "Vision & Mission",
+      "visionTitle": "Vision",
+      "visionDesc": "To be Indonesia's leading technology ecosystem — where business and digital innovation unite through real collaboration for intelligent growth.",
+      "missionTitle": "Mission",
+      "missionDesc": "We are here to ensure every business has access to the best technology. From AI, custom software, to blockchain — all within one transparent and efficient ecosystem."
+    },
+    "pillars": {
+      "eyebrow": "Core Pillars",
+      "title": "Our Main",
+      "highlight": "Technology Pillars",
+      "description": "Five integrated technology pillars that are the foundation of the Lambordi ecosystem's growth.",
+      "items": [
+        { "title": "Smart Business Solution", "subtitle": "Business Intelligence", "description": "Business process automation and data analysis for maximum profitability.", "icon": "🧠" },
+        { "title": "Academic Transformation", "subtitle": "Future Education", "description": "AI Learning Assistant and academic personalization for educational institutions.", "icon": "🎓" },
+        { "title": "Social Media Management", "subtitle": "Social Intelligence", "description": "Data-driven branding strategy and digital content management.", "icon": "🌐" },
+        { "title": "Software Development", "subtitle": "Development", "description": "Custom system infrastructure (CRM, ERP, Web & App) integrated.", "icon": "💻" },
+        { "title": "Blockchain Solution", "subtitle": "Web3", "description": "Transaction security and data transparency through Smart Contract technology.", "icon": "🔗" }
+      ]
+    },
+    "portfolio": {
+      "eyebrow": "Ecosystem Portfolio",
+      "title": "Our",
+      "highlight": "Flagship Companies",
+      "items": [
+        {
+          "category": "Intelligence & Operations",
+          "title": "RASIO AI",
+          "description": "The main technology development center in the Lambordi ecosystem. Rasio AI is responsible for developing intelligent solutions and automation that strengthens other business pillars.",
+          "features": ["AI Research & Development", "Predictive Data Modeling", "Enterprise Automation Hub"],
+          "cta": "Explore Rasio AI"
+        },
+        {
+          "category": "Architecture & Construction",
+          "title": "LAMBORDI STUDIO",
+          "description": "A prestigious portfolio in interior construction and iconic architecture. We integrate AI-based project management to ensure accurate, on-time, and high-quality results.",
+          "features": ["Bespoke Residential Design", "Commercial & Enterprise Construction", "Smart Project Management Hub"],
+          "cta": "Visit Studio"
+        },
+        {
+          "category": "Luxury Automotive",
+          "title": "LAMBORDI AUTO",
+          "description": "An exclusive portfolio in luxury vehicle and supercar curation. Backed by automatic valuation systems and digital financial workflows to ensure transparency in every transaction.",
+          "features": ["Luxury & Supercar Sourcing", "AI-Driven Market Price Analysis", "Automated Finance Workflow"],
+          "cta": "Learn More"
+        }
+      ]
+    },
+    "team": {
+      "eyebrow": "Leadership Team",
+      "title": "Meet",
+      "highlight": "Our Visionaries",
+      "description": "Guided by industry experts dedicated to driving innovation and client success within the digital ecosystem.",
+      "members": [
+        { "name": "John De", "role": "Founder & Visionary", "image": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=400&h=400&fit=crop" },
+        { "name": "Sarah Amelia", "role": "Chief Executive Officer", "image": "https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=400&h=400&fit=crop" },
+        { "name": "David Kurniawan", "role": "Chief Technology Officer", "image": "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=400&h=400&fit=crop" },
+        { "name": "Budi Santoso", "role": "Chief Commissioner", "image": "https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=400&h=400&fit=crop" }
+      ]
+    }
+  },
+  "ecosystemPage": {
+    "hero": {
+      "title": "LAMBORDI ECOSYSTEM",
+      "description": "Three integrated business units working together to deliver comprehensive technology solutions for your business growth."
+    },
+    "products": [
+      { "title": "AI Business Analytics", "link": "#companies", "thumbnail": "/images/ecosystem/rasio-ai.png" },
+      { "title": "Interior Architecture", "link": "#companies", "thumbnail": "/images/ecosystem/studio.png" },
+      { "title": "Luxury Auto Curation", "link": "#companies", "thumbnail": "/images/ecosystem/auto.png" },
+      { "title": "Predictive Modeling", "link": "#companies", "thumbnail": "/images/ecosystem/ai-analytics.png" },
+      { "title": "Blockchain Solutions", "link": "#companies", "thumbnail": "/images/ecosystem/blockchain.png" },
+      { "title": "Social Intelligence", "link": "#companies", "thumbnail": "/images/ecosystem/social.png" },
+      { "title": "Smart Automation", "link": "#companies", "thumbnail": "/images/ecosystem/rasio-ai.png" },
+      { "title": "Project Management", "link": "#companies", "thumbnail": "/images/ecosystem/studio.png" },
+      { "title": "Vehicle Valuation AI", "link": "#companies", "thumbnail": "/images/ecosystem/auto.png" },
+      { "title": "Data Pipeline", "link": "#companies", "thumbnail": "/images/ecosystem/ai-analytics.png" },
+      { "title": "DeFi Integration", "link": "#companies", "thumbnail": "/images/ecosystem/blockchain.png" },
+      { "title": "Content Strategy", "link": "#companies", "thumbnail": "/images/ecosystem/social.png" },
+      { "title": "Enterprise AI", "link": "#companies", "thumbnail": "/images/ecosystem/rasio-ai.png" },
+      { "title": "Design Rendering", "link": "#companies", "thumbnail": "/images/ecosystem/studio.png" },
+      { "title": "Fleet Management", "link": "#companies", "thumbnail": "/images/ecosystem/auto.png" }
+    ],
+    "companies": [
+      {
+        "title": "Lambordistudio",
+        "description": "Lambordistudio is a business unit focused on prestigious interior construction and architecture. We integrate AI technology in project management to ensure every construction detail is executed with high precision.",
+        "image": "https://lambordi.com/logo/logoalter.webp",
+        "color": "#0066FF",
+        "features": ["AI-Powered Project Management", "Interior Design & Architecture", "Precision Construction", "Quality Assurance System"],
+        "cta": "Learn More"
+      },
+      {
+        "title": "Lambordi Auto",
+        "description": "Lambordi Auto delivers a premium experience in luxury vehicle and supercar curation. With AI integration, we provide transparent and accurate price valuations, as well as efficient financing processes.",
+        "image": "https://images.unsplash.com/photo-1544636331-e26879cd4d9b?w=900&q=80",
+        "color": "#A3E635",
+        "features": ["AI Valuation System", "Luxury Vehicle Curation", "Transparent Financing", "Premium After-Sales Service"],
+        "cta": "Learn More"
+      },
+      {
+        "title": "Rasio AI",
+        "description": "Rasio AI is the technology innovation center that drives the entire Lambordi ecosystem. We develop cutting-edge AI solutions for data analysis, business process automation, and digital strategy optimization.",
+        "image": "https://images.unsplash.com/photo-1677442135703-1787eea5ce01?w=900&q=80",
+        "color": "#FF6B35",
+        "features": ["Business Intelligence & Analytics", "Process Automation", "Digital Strategy Optimization", "Custom AI Solutions"],
+        "cta": "Learn More"
+      }
+    ],
+    "cta": {
+      "title": "Ready to Join Our Ecosystem?",
+      "description": "Contact us for a free consultation and discover how the Lambordi ecosystem can support your business growth.",
+      "button": "Contact Us"
+    }
+  },
+  "servicesPage": {
+    "hero": {
+      "title": "OUR SERVICES",
+      "description": "Five integrated technology pillars supporting your overall business growth, from AI to blockchain."
+    },
+    "pillars": [
+      {
+        "id": 1,
+        "title": "Smart Business Solution",
+        "subtitle": "Business Intelligence & Automation",
+        "description": "Data-driven and AI solutions to help businesses make smarter and more efficient decisions.",
+        "fullDescription": "We deliver Business Intelligence and Automation solutions that harness the power of AI to deeply analyze your business data. From sales forecasting to workflow automation, every feature is designed to measurably increase profitability and operational efficiency.",
+        "color": "#0066FF",
+        "features": [
+          "AI-Powered Data Analytics",
+          "Sales Prediction & Forecasting",
+          "Automated Business Workflows",
+          "Real-time Performance Dashboard",
+          "Custom Report Generation"
+        ]
+      },
+      {
+        "id": 2,
+        "title": "Academic Transformation",
+        "subtitle": "Future Education & Learning Tech",
+        "description": "Platforms and technology for a more interactive modern education transformation.",
+        "fullDescription": "Transforming the world of education with AI technology designed specifically for academic institutions. From schools to universities, we help improve the quality of learning with advanced personalization and automation systems.",
+        "color": "#FF6B35",
+        "features": [
+          "AI Learning Assistant",
+          "Automated Essay & Assignment Checker",
+          "Personalized Learning Paths",
+          "Smart LMS Integration",
+          "Analytics & Progress Tracking"
+        ]
+      },
+      {
+        "id": 3,
+        "title": "Social Media Management",
+        "subtitle": "Social Intelligence & Digital Marketing",
+        "description": "Strategies and tools to maximize your digital presence and brand engagement.",
+        "fullDescription": "Manage your brand professionally across all digital platforms. With data-driven content strategies, automated posting schedules, and accurate performance reports, we help you generate measurable leads and engagement.",
+        "color": "#FF69B4",
+        "features": [
+          "Content Strategy & Planning",
+          "AI-Powered Caption Generation",
+          "Multi-Platform Scheduling",
+          "Performance Analytics",
+          "Competitor Analysis"
+        ]
+      },
+      {
+        "id": 4,
+        "title": "Blockchain Solution",
+        "subtitle": "Web3 & Decentralized Tech",
+        "description": "Blockchain technology implementation for business security and transparency.",
+        "fullDescription": "Transaction security and data transparency with next-generation blockchain technology. From smart contracts to supply chain tracking, everything is recorded securely and reliably in a decentralized system.",
+        "color": "#A3E635",
+        "features": [
+          "Smart Contract Development",
+          "Token & NFT Solutions",
+          "Supply Chain Transparency",
+          "Secure Wallet Integration",
+          "Blockchain Consulting"
+        ]
+      },
+      {
+        "id": 5,
+        "title": "Software Development",
+        "subtitle": "Custom Development & Tech Solutions",
+        "description": "Custom software development tailored to your unique business needs.",
+        "fullDescription": "Build a custom system that perfectly fits your business needs. Websites, mobile apps, CRMs, ERPs — we handle everything from planning to becoming an integrated modern business management system.",
+        "color": "#8B5CF6",
+        "features": [
+          "Custom Web Development",
+          "Mobile App (iOS & Android)",
+          "CRM & ERP Systems",
+          "API Development & Integration",
+          "Cloud Infrastructure Setup"
+        ]
+      }
+    ],
+    "cta": {
+      "title": "Need a Custom Solution?",
+      "description": "Every business is unique. Contact us to discuss your specific needs and find the right solution.",
+      "button": "Discuss with Our Team"
+    }
+  },
+  "productsPage": {
+    "hero": {
+      "title": "OUR PRODUCTS",
+      "description": "Comprehensive product solutions for every business need, from AI automation to custom software development."
+    },
+    "items": [
+      {
+        "title": "SMART BUSINESS SOLUTION (RASIO AI)",
+        "description": "Rasio AI's flagship product to measurably increase profitability and operational efficiency. We help you automate complex business processes through smart data analysis.",
+        "features": [
+          "AI Chatbot & Marketing Assistant",
+          "Sales Prediction & Data Analyzer",
+          "Smart Automation Workflow",
+          "Real-time Business Dashboard",
+          "Custom Integration API"
+        ],
+        "cta": "Start Now",
+        "pricing": "Custom",
+        "color": "#0066FF"
+      },
+      {
+        "title": "ACADEMIC TRANSFORMATION",
+        "description": "Transforming educational institutions with AI technology designed for schools and campuses. Helping improve the quality of learning with personalized systems and academic automation.",
+        "features": [
+          "AI Learning Assistant & Essay Checker",
+          "Auto Quiz Generator",
+          "Smart LMS & Personalized Engine",
+          "Student Progress Analytics",
+          "Institutional Dashboard"
+        ],
+        "cta": "View Platform",
+        "pricing": "Per Institution",
+        "color": "#FF6B35"
+      },
+      {
+        "title": "SOCIAL MEDIA MANAGEMENT",
+        "description": "Manage your brand professionally across all digital platforms. Data-driven content strategies, automated posting schedules, and accurate performance reports to generate measurable leads.",
+        "features": [
+          "Content Planner Pro & Caption AI",
+          "Auto Scheduler & Insight Analytics",
+          "Ads Performance Tracker",
+          "Competitor Monitoring",
+          "Monthly Performance Report"
+        ],
+        "cta": "Manage Your Brand",
+        "pricing": "Monthly",
+        "color": "#FF69B4"
+      },
+      {
+        "title": "BLOCKCHAIN SOLUTION",
+        "description": "Transaction security and data transparency with next-generation blockchain technology. From smart contracts to supply chains — everything is recorded, reliable, and secure.",
+        "features": [
+          "Smart Contract & Token Dashboard",
+          "NFT Marketplace System",
+          "Wallet & Supply Chain Integration",
+          "Blockchain Consulting",
+          "Security Audit"
+        ],
+        "cta": "Explore Solutions",
+        "pricing": "Project-based",
+        "color": "#A3E635"
+      },
+      {
+        "title": "SOFTWARE DEVELOPMENT",
+        "description": "Build a custom system that perfectly fits your business needs. Websites, mobile apps, CRM, ERP — we handle everything from scratch to becoming a modern business management system.",
+        "features": [
+          "Website Builder & Mobile App",
+          "CRM System & ERP Dashboard",
+          "API Integration Hub",
+          "Cloud Infrastructure",
+          "Maintenance & Support"
+        ],
+        "cta": "Discuss Project",
+        "pricing": "Custom",
+        "color": "#8B5CF6"
+      }
+    ],
+    "detailTitle": "Product Details",
+    "cta": {
+      "title": "Not Sure Which Product is Right for You?",
+      "description": "Consult your business needs with our team. We will help you find the most suitable solution.",
+      "button": "Free Consultation"
+    }
+  },
+  "footer": {
+    "description": "An integrated technology ecosystem to scale your business with AI, software, and future digital strategies.",
+    "ecosystem": {
+      "title": "Ecosystem",
+      "links": [
+        { "label": "Rasio AI", "href": "/ecosystem" },
+        { "label": "Lambordistudio", "href": "/ecosystem" },
+        { "label": "Lambordi Auto", "href": "/ecosystem" }
+      ]
+    },
+    "services": {
+      "title": "Services",
+      "links": [
+        { "label": "Business Intelligence", "href": "/services" },
+        { "label": "Academic Transformation", "href": "/services" },
+        { "label": "Social Media", "href": "/services" },
+        { "label": "Blockchain Solution", "href": "/services" },
+        { "label": "Software Development", "href": "/services" }
+      ]
+    },
+    "company": {
+      "title": "Company",
+      "links": [
+        { "label": "About Us", "href": "/about" },
+        { "label": "Products", "href": "/products" },
+        { "label": "Contact Us", "href": "/contact" }
+      ]
+    },
+    "copyright": "All rights reserved.",
+    "privacy": "Privacy Policy",
+    "terms": "Terms & Conditions"
+  },
+  "faqTestimonials": {
+    "faq": {
+      "badge": "FAQ",
+      "title": "Frequently asked questions",
+      "description": "Everything you need to know about our platform.",
+      "items": [
+        {
+          "id": "1",
+          "title": "What makes Origin UI different?",
+          "content": "Origin UI focuses on developer experience and performance. Built with TypeScript, it offers excellent type safety, follows accessibility standards, and provides comprehensive documentation with regular updates."
+        },
+        {
+          "id": "2",
+          "title": "How can I customize the components?",
+          "content": "Use our CSS variables for global styling, or className and style props for component-specific changes. We support CSS modules, Tailwind, and dark mode out of the box."
+        },
+        {
+          "id": "3",
+          "title": "Is Origin UI optimized for performance?",
+          "content": "Yes, with tree-shaking, code splitting, and minimal runtime overhead. Most components are under 5KB gzipped."
+        },
+        {
+          "id": "4",
+          "title": "How accessible are the components?",
+          "content": "All components follow WAI-ARIA standards, featuring proper ARIA attributes, keyboard navigation, and screen reader support. Regular testing ensures compatibility with NVDA, VoiceOver, and JAWS."
+        }
+      ]
+    },
+    "testimonials": [
+      {
+        "text": "This ERP revolutionized our operations, streamlining finance and inventory. The cloud-based platform keeps us productive, even remotely.",
+        "image": "https://randomuser.me/api/portraits/women/1.jpg",
+        "name": "Briana Patton",
+        "role": "Operations Manager"
+      },
+      {
+        "text": "Implementing this ERP was smooth and quick. The customizable, user-friendly interface made team training effortless.",
+        "image": "https://randomuser.me/api/portraits/men/2.jpg",
+        "name": "Bilal Ahmed",
+        "role": "IT Manager"
+      },
+      {
+        "text": "The support team is exceptional, guiding us through setup and providing ongoing assistance, ensuring our satisfaction.",
+        "image": "https://randomuser.me/api/portraits/women/3.jpg",
+        "name": "Saman Malik",
+        "role": "Customer Support Lead"
+      },
+      {
+        "text": "This ERP's seamless integration enhanced our business operations and efficiency. Highly recommend for its intuitive interface.",
+        "image": "https://randomuser.me/api/portraits/men/4.jpg",
+        "name": "Omar Raza",
+        "role": "CEO"
+      },
+      {
+        "text": "Its robust features and quick support have transformed our workflow, making us significantly more efficient.",
+        "image": "https://randomuser.me/api/portraits/women/5.jpg",
+        "name": "Zainab Hussain",
+        "role": "Project Manager"
+      },
+      {
+        "text": "The smooth implementation exceeded expectations. It streamlined processes, improving overall business performance.",
+        "image": "https://randomuser.me/api/portraits/women/6.jpg",
+        "name": "Aliza Khan",
+        "role": "Business Analyst"
+      },
+      {
+        "text": "Our business functions improved with a user-friendly design and positive customer feedback.",
+        "image": "https://randomuser.me/api/portraits/men/7.jpg",
+        "name": "Farhan Siddiqui",
+        "role": "Marketing Director"
+      },
+      {
+        "text": "They delivered a solution that exceeded expectations, understanding our needs and enhancing our operations.",
+        "image": "https://randomuser.me/api/portraits/women/8.jpg",
+        "name": "Sana Sheikh",
+        "role": "Sales Manager"
+      },
+      {
+        "text": "Using this ERP, our online presence and conversions significantly improved, boosting business performance.",
+        "image": "https://randomuser.me/api/portraits/men/9.jpg",
+        "name": "Hassan Ali",
+        "role": "E-commerce Manager"
+      }
+    ]
+  },
+  "trustedClients": {
+    "title": "TRUSTED BY INDUSTRY LEADERS",
+    "description": "Collaborating with visionary companies to build the future."
+  },
+  "ai": {
+    "title": "Lambo AI",
+    "status": "Active Assistant",
+    "welcome": "Welcome to Lambordi! I am your virtual assistant. How can I help you regarding our products or technology ecosystem today?",
+    "placeholder": "Type your message...",
+    "footer": "Powered by Lambordi Intelligence",
+    "prompts": {
+      "products": "What are Lambordi products?",
+      "integration": "How to integrate AI?",
+      "pillars": "About technology pillars",
+      "contact": "Contact expert team"
+    }
+  },
+  "contactPage": {
+    "title": "Contact Us",
+    "description": "Have a question or want to discuss a project? Reach out to us through the form below, and our team will get back to you via WhatsApp.",
+    "info": {
+      "phone": "Phone / WhatsApp",
+      "email": "Email",
+      "location": "Location"
+    },
+    "form": {
+      "nameLabel": "Your Name",
+      "namePlaceholder": "John Doe",
+      "emailLabel": "Email Address",
+      "emailPlaceholder": "john@example.com",
+      "subjectLabel": "Subject",
+      "subjectPlaceholder": "How can we help you?",
+      "messageLabel": "Message",
+      "messagePlaceholder": "Tell us about your project or inquiry...",
+      "submitButton": "Send via WhatsApp"
+    }
+  },
+  "client": {
+    "eyebrow": "Integrations",
+    "title": "Connect With Your Favorite Tools",
+    "description": "The Lambordi ecosystem is designed to work seamlessly with various world-leading technology platforms."
+  },
+  "products2": {
+    "items": [
+      {
+        "id": "smart-business",
+        "title": "SMART BUSINESS SOLUTION (RASIO AI)",
+        "description": "Increase profitability and operational efficiency through intelligent data analysis and AI-powered automation."
+      },
+      {
+        "id": "academic-transformation",
+        "title": "ACADEMIC TRANSFORMATION",
+        "description": "AI technology for modern education transformation and personalized learning systems."
+      },
+      {
+        "id": "social-media",
+        "title": "SOCIAL MEDIA MANAGEMENT",
+        "description": "Data-driven content strategy and automated posting schedules for professional brand management."
+      },
+      {
+        "id": "creative-studio",
+        "title": "CREATIVE STUDIO & DESIGN",
+        "description": "Visual asset production, branding, and creative design to strengthen your brand identity."
+      },
+      {
+        "id": "blockchain-solution",
+        "title": "BLOCKCHAIN SOLUTION",
+        "description": "Transaction security and data transparency with next-generation blockchain technology."
+      },
+      {
+        "id": "software-development",
+        "title": "SOFTWARE DEVELOPMENT",
+        "description": "Building custom digital ecosystems (Website & Mobile App) tailored to your business needs."
+      }
+    ]
+  }
+}

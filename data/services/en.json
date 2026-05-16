@@ -1,0 +1,47 @@
+[
+  {
+    "id": 1,
+    "title": "Smart Business Solution",
+    "subtitle": "Business Intelligence & Automation",
+    "description": "Data and AI-based solutions to help businesses make smarter and more efficient decisions.",
+    "icon": "🧠",
+    "rgb": "99,102,241",
+    "variant": "featured"
+  },
+  {
+    "id": 2,
+    "title": "Academic Transformation",
+    "subtitle": "Future Education & Learning Tech",
+    "description": "Platforms and technology for transforming modern education into a more interactive experience.",
+    "icon": "🎓",
+    "rgb": "139,92,246",
+    "variant": "standard"
+  },
+  {
+    "id": 3,
+    "title": "Social Media Management",
+    "subtitle": "Social Intelligence & Digital Marketing",
+    "description": "Strategies and tools to maximize digital presence and brand engagement.",
+    "icon": "🌐",
+    "rgb": "168,85,247",
+    "variant": "standard"
+  },
+  {
+    "id": 4,
+    "title": "Blockchain Solution",
+    "subtitle": "Web3 & Decentralized Tech",
+    "description": "Implementing blockchain technology for business security and transparency.",
+    "icon": "⛓️",
+    "rgb": "59,130,246",
+    "variant": "compact"
+  },
+  {
+    "id": 5,
+    "title": "Software Development",
+    "subtitle": "Custom Development & Tech Solutions",
+    "description": "Custom software development tailored to your unique business needs.",
+    "icon": "💻",
+    "rgb": "236,72,153",
+    "variant": "compact"
+  }
+]

@@ -1,0 +1,566 @@
+{
+  "nav": {
+    "about": "TENTANG",
+    "ecosystem": "EKOSISTEM",
+    "services": "LAYANAN",
+    "products": "PRODUK",
+    "contact": "HUBUNGI KAMI",
+    "explore": "JELAJAHI EKOSISTEM",
+    "ask_ai": "TANYA AI"
+  },
+  "lang": {
+    "indonesian": "Bahasa Indonesia",
+    "english": "English",
+    "chinese": "中文"
+  },
+  "homeCta": {
+    "title": "SIAP KEMBANGKAN BISNIS ANDA?",
+    "description": "Gabung dengan ekosistem Lambordi dan mulai transformasi digital yang nyata.",
+    "button": "Hubungi Kami"
+  },
+  "hero": {
+    "eyebrow": "Ekosistem Teknologi Terintegrasi",
+    "title": "skalakan bisnis anda dengan ekosistem teknologi terintegrasi.",
+    "highlight": "Ekosistem Teknologi Terintegrasi",
+    "description": "Bergabung dengan ekosistem Lambordi — tempat AI, software, dan strategi digital bekerja selaras untuk mendorong bisnis Anda ke level berikutnya.",
+
+    "counter-products": {
+      "label": "Produk",
+      "value": "10K+"
+    },
+    "counter-accuracy": {
+      "label": "Akurasi",
+      "value": "99%"
+    },
+    "counter-live": {
+      "label": "Aktif",
+      "value": "24/7"
+    },
+    "cta": {
+      "start": "Mulai Sekarang",
+      "explore": "Jelajahi Ekosistem"
+    },
+    "scroll": {
+      "title1": "Teknologi yang Mengubah",
+      "title2": "Masa Depan Bisnis",
+      "subtitle": "Solusi inovatif untuk mempercepat pertumbuhan perusahaan Anda di era digital"
+    },
+    "stats": {
+      "badge": "Dipercaya oleh Pemimpin Industri",
+      "title": "Hasil Terbukti,",
+      "highlight": "Dampak Terukur",
+      "footer": "Scroll untuk jelajahi ekosistem kami"
+    }
+  },
+  "about": {
+    "eyebrow": "EKOSISTEM",
+    "title": "JELAJAHI",
+    "highlight": "EKOSISTEM LAMBORDI",
+    "description": "Layanan teknologi kami yang saling terhubung, dirancang untuk satu tujuan — pertumbuhan bisnis Anda.",
+    "footer": "Lambordi Group"
+  },
+  "services": {
+    "badge": "Ekosistem Teknologi Terintegrasi",
+    "title": "Pilar Utama",
+    "highlight": "Kami",
+    "description": "Lima pilar teknologi terintegrasi yang mendukung pertumbuhan bisnis Anda secara menyeluruh.",
+    "cta": "Konsultasikan Kebutuhan Anda",
+    "ctaSubtext": "Tim ahli kami siap membantu transformasi digital bisnis Anda"
+  },
+  "aboutPage": {
+    "hero": {
+      "eyebrow": "Kisah Kami",
+      "title": "Membangun Masa Depan",
+      "highlight": "Ekosistem Digital",
+      "description": "Kami membangun ekosistem teknologi yang saling terhubung, mendorong bisnis tumbuh lebih cepat, lebih cerdas, dan lebih efisien — semua dalam satu platform terintegrasi.",
+      "cta": "Jelajahi Ekosistem",
+      "ctaSecondary": "Hubungi Kami"
+    },
+    "stats": [
+      { "value": "50+", "label": "Proyek Aktif" },
+      { "value": "99%", "label": "Kepuasan Klien" },
+      { "value": "5", "label": "Pilar Teknologi" },
+      { "value": "24/7", "label": "Uptime Sistem" }
+    ],
+    "visionMission": {
+      "eyebrow": "Visi & Misi",
+      "visionTitle": "Visi",
+      "visionDesc": "Menjadi ekosistem teknologi terdepan di Indonesia — tempat di mana bisnis dan inovasi digital menyatu melalui kolaborasi nyata untuk pertumbuhan yang cerdas.",
+      "missionTitle": "Misi",
+      "missionDesc": "Kami hadir untuk memastikan setiap bisnis punya akses ke teknologi terbaik. Dari AI, software custom, hingga blockchain — semua dalam satu ekosistem yang transparan dan efisien."
+    },
+    "pillars": {
+      "eyebrow": "Pilar Utama",
+      "title": "Pilar Teknologi",
+      "highlight": "Utama Kami",
+      "description": "Lima pilar teknologi terintegrasi yang menjadi fondasi pertumbuhan ekosistem Lambordi.",
+      "items": [
+        { "title": "Smart Business Solution", "subtitle": "Business Intelligence", "description": "Otomasi proses bisnis dan analisis data untuk profitabilitas maksimal.", "icon": "🧠" },
+        { "title": "Academic Transformation", "subtitle": "Future Education", "description": "AI Learning Assistant dan personalisasi akademik untuk institusi pendidikan.", "icon": "🎓" },
+        { "title": "Social Media Management", "subtitle": "Social Intelligence", "description": "Strategi branding dan pengelolaan konten digital berbasis data terukur.", "icon": "🌐" },
+        { "title": "Software Development", "subtitle": "Development", "description": "Pembangunan infrastruktur sistem custom (CRM, ERP, Web & App) terintegrasi.", "icon": "💻" },
+        { "title": "Blockchain Solution", "subtitle": "Web3", "description": "Keamanan transaksi dan transparansi data melalui teknologi Smart Contract.", "icon": "🔗" }
+      ]
+    },
+    "portfolio": {
+      "eyebrow": "Portofolio Ekosistem",
+      "title": "Perusahaan",
+      "highlight": "Unggulan Kami",
+      "items": [
+        {
+          "category": "Intelligence & Operasi",
+          "title": "RASIO AI",
+          "description": "Pusat pengembangan teknologi utama dalam ekosistem Lambordi. Rasio AI bertanggung jawab atas pengembangan solusi cerdas dan otomasi yang memperkuat pilar bisnis lainnya.",
+          "features": ["AI Research & Development", "Predictive Data Modeling", "Enterprise Automation Hub"],
+          "cta": "Jelajahi Rasio AI"
+        },
+        {
+          "category": "Arsitektur & Konstruksi",
+          "title": "LAMBORDI STUDIO",
+          "description": "Portofolio prestisius dalam konstruksi interior dan arsitektur ikonik. Kami mengintegrasikan manajemen proyek berbasis AI untuk menjamin hasil yang akurat, tepat waktu, dan berkualitas tinggi.",
+          "features": ["Bespoke Residential Design", "Commercial & Enterprise Construction", "Smart Project Management Hub"],
+          "cta": "Kunjungi Studio"
+        },
+        {
+          "category": "Otomotif Mewah",
+          "title": "LAMBORDI AUTO",
+          "description": "Portofolio eksklusif dalam kurasi kendaraan luxury dan supercar. Didukung oleh sistem valuasi otomatis dan alur kerja finansial digital untuk menjamin transparansi setiap transaksi.",
+          "features": ["Luxury & Supercar Sourcing", "AI-Driven Market Price Analysis", "Automated Finance Workflow"],
+          "cta": "Pelajari Lebih Lanjut"
+        }
+      ]
+    },
+    "team": {
+      "eyebrow": "Tim Kepemimpinan",
+      "title": "Bertemu",
+      "highlight": "Para Visioner Kami",
+      "description": "Dipandu oleh para ahli industri yang berdedikasi untuk mendorong inovasi dan kesuksesan klien dalam ekosistem digital.",
+      "members": [
+        { "name": "John De", "role": "Founder & Visionary", "image": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=400&h=400&fit=crop" },
+        { "name": "Sarah Amelia", "role": "Chief Executive Officer", "image": "https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=400&h=400&fit=crop" },
+        { "name": "David Kurniawan", "role": "Chief Technology Officer", "image": "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=400&h=400&fit=crop" },
+        { "name": "Budi Santoso", "role": "Komisaris Utama", "image": "https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=400&h=400&fit=crop" }
+      ]
+    }
+  },
+  "ecosystemPage": {
+    "hero": {
+      "title": "EKOSISTEM LAMBORDI",
+      "description": "Tiga unit bisnis terintegrasi yang bekerja bersama untuk memberikan solusi teknologi komprehensif bagi pertumbuhan bisnis Anda."
+    },
+    "products": [
+      { "title": "AI Business Analytics", "link": "#companies", "thumbnail": "/images/ecosystem/rasio-ai.png" },
+      { "title": "Arsitektur Interior", "link": "#companies", "thumbnail": "/images/ecosystem/studio.png" },
+      { "title": "Kurasi Otomotif Mewah", "link": "#companies", "thumbnail": "/images/ecosystem/auto.png" },
+      { "title": "Pemodelan Prediktif", "link": "#companies", "thumbnail": "/images/ecosystem/ai-analytics.png" },
+      { "title": "Solusi Blockchain", "link": "#companies", "thumbnail": "/images/ecosystem/blockchain.png" },
+      { "title": "Social Intelligence", "link": "#companies", "thumbnail": "/images/ecosystem/social.png" },
+      { "title": "Otomasi Cerdas", "link": "#companies", "thumbnail": "/images/ecosystem/rasio-ai.png" },
+      { "title": "Manajemen Proyek", "link": "#companies", "thumbnail": "/images/ecosystem/studio.png" },
+      { "title": "AI Valuasi Kendaraan", "link": "#companies", "thumbnail": "/images/ecosystem/auto.png" },
+      { "title": "Pipeline Data", "link": "#companies", "thumbnail": "/images/ecosystem/ai-analytics.png" },
+      { "title": "Integrasi DeFi", "link": "#companies", "thumbnail": "/images/ecosystem/blockchain.png" },
+      { "title": "Strategi Konten", "link": "#companies", "thumbnail": "/images/ecosystem/social.png" },
+      { "title": "AI Perusahaan", "link": "#companies", "thumbnail": "/images/ecosystem/rasio-ai.png" },
+      { "title": "Rendering Desain", "link": "#companies", "thumbnail": "/images/ecosystem/studio.png" },
+      { "title": "Manajemen Armada", "link": "#companies", "thumbnail": "/images/ecosystem/auto.png" }
+    ],
+    "companies": [
+      {
+        "title": "Lambordistudio",
+        "description": "Lambordistudio adalah unit bisnis yang berfokus pada konstruksi interior dan arsitektur prestisius. Kami mengintegrasikan teknologi AI dalam manajemen proyek untuk memastikan setiap detail pembangunan tereksekusi dengan presisi tinggi.",
+        "image": "https://lambordi.com/logo/logoalter.webp",
+        "color": "#0066FF",
+        "features": ["AI-Powered Project Management", "Interior Design & Architecture", "Precision Construction", "Quality Assurance System"],
+        "cta": "Pelajari Lebih Lanjut"
+      },
+      {
+        "title": "Lambordi Auto",
+        "description": "Lambordi Auto menghadirkan pengalaman premium dalam kurasi kendaraan mewah dan supercar. Dengan integrasi AI, kami menyediakan sistem valuasi harga yang transparan dan akurat.",
+        "image": "https://images.unsplash.com/photo-1544636331-e26879cd4d9b?w=900&q=80",
+        "color": "#A3E635",
+        "features": ["AI Valuation System", "Luxury Vehicle Curation", "Transparent Financing", "Premium After-Sales Service"],
+        "cta": "Pelajari Lebih Lanjut"
+      },
+      {
+        "title": "Rasio AI",
+        "description": "Rasio AI adalah pusat inovasi teknologi yang menggerakkan seluruh ekosistem Lambordi. Kami mengembangkan solusi AI mutakhir untuk analisis data, otomasi proses bisnis, dan optimasi strategi digital.",
+        "image": "https://images.unsplash.com/photo-1677442135703-1787eea5ce01?w=900&q=80",
+        "color": "#FF6B35",
+        "features": ["Business Intelligence & Analytics", "Process Automation", "Digital Strategy Optimization", "Custom AI Solutions"],
+        "cta": "Pelajari Lebih Lanjut"
+      }
+    ],
+    "cta": {
+      "title": "Siap Bergabung dengan Ekosistem Kami?",
+      "description": "Hubungi kami untuk konsultasi gratis dan temukan bagaimana ekosistem Lambordi dapat mendukung pertumbuhan bisnis Anda.",
+      "button": "Hubungi Kami"
+    }
+  },
+  "servicesPage": {
+    "hero": {
+      "title": "LAYANAN KAMI",
+      "description": "Lima pilar teknologi terintegrasi yang mendukung pertumbuhan bisnis Anda secara menyeluruh, dari AI hingga blockchain."
+    },
+    "pillars": [
+      {
+        "id": 1,
+        "title": "Smart Business Solution",
+        "subtitle": "Business Intelligence & Automation",
+        "description": "Solusi berbasis data dan AI untuk membantu bisnis membuat keputusan lebih cerdas dan efisien.",
+        "fullDescription": "Kami menghadirkan solusi Business Intelligence dan Automation yang memanfaatkan kekuatan AI untuk menganalisis data bisnis Anda secara mendalam. Dari prediksi penjualan hingga otomatisasi workflow, setiap fitur dirancang untuk meningkatkan profitabilitas dan efisiensi operasional secara terukur.",
+        "color": "#0066FF",
+        "features": [
+          "AI-Powered Data Analytics",
+          "Sales Prediction & Forecasting",
+          "Automated Business Workflows",
+          "Real-time Performance Dashboard",
+          "Custom Report Generation"
+        ]
+      },
+      {
+        "id": 2,
+        "title": "Academic Transformation",
+        "subtitle": "Future Education & Learning Tech",
+        "description": "Platform dan teknologi untuk transformasi pendidikan modern yang lebih interaktif.",
+        "fullDescription": "Transformasi dunia pendidikan dengan teknologi AI yang dirancang khusus untuk institusi akademik. Dari sekolah hingga universitas, kami membantu meningkatkan kualitas pembelajaran dengan sistem personalisasi dan otomatisasi yang canggih.",
+        "color": "#FF6B35",
+        "features": [
+          "AI Learning Assistant",
+          "Automated Essay & Assignment Checker",
+          "Personalized Learning Paths",
+          "Smart LMS Integration",
+          "Analytics & Progress Tracking"
+        ]
+      },
+      {
+        "id": 3,
+        "title": "Social Media Management",
+        "subtitle": "Social Intelligence & Digital Marketing",
+        "description": "Strategi dan tools untuk memaksimalkan kehadiran digital dan engagement brand Anda.",
+        "fullDescription": "Kelola brand Anda secara profesional di semua platform digital. Dengan strategi konten berbasis data, jadwal posting otomatis, dan laporan performa yang akurat, kami membantu Anda menghasilkan leads dan engagement yang terukur.",
+        "color": "#FF69B4",
+        "features": [
+          "Content Strategy & Planning",
+          "AI-Powered Caption Generation",
+          "Multi-Platform Scheduling",
+          "Performance Analytics",
+          "Competitor Analysis"
+        ]
+      },
+      {
+        "id": 4,
+        "title": "Blockchain Solution",
+        "subtitle": "Web3 & Decentralized Tech",
+        "description": "Implementasi teknologi blockchain untuk keamanan dan transparansi bisnis.",
+        "fullDescription": "Keamanan transaksi dan transparansi data dengan teknologi blockchain generasi baru. Dari smart contract hingga supply chain tracking, semua tercatat dengan aman dan terpercaya dalam sistem terdesentralisasi.",
+        "color": "#A3E635",
+        "features": [
+          "Smart Contract Development",
+          "Token & NFT Solutions",
+          "Supply Chain Transparency",
+          "Secure Wallet Integration",
+          "Blockchain Consulting"
+        ]
+      },
+      {
+        "id": 5,
+        "title": "Software Development",
+        "subtitle": "Custom Development & Tech Solutions",
+        "description": "Pengembangan software custom yang disesuaikan dengan kebutuhan unik bisnis Anda.",
+        "fullDescription": "Bangun sistem custom yang sesuai dengan kebutuhan bisnis Anda. Website, aplikasi mobile, CRM, ERP — kami tangani dari perencanaan hingga menjadi sistem manajemen bisnis modern yang terintegrasi.",
+        "color": "#8B5CF6",
+        "features": [
+          "Custom Web Development",
+          "Mobile App (iOS & Android)",
+          "CRM & ERP Systems",
+          "API Development & Integration",
+          "Cloud Infrastructure Setup"
+        ]
+      }
+    ],
+    "cta": {
+      "title": "Butuh Solusi Khusus?",
+      "description": "Setiap bisnis unik. Hubungi kami untuk mendiskusikan kebutuhan spesifik Anda dan temukan solusi yang tepat.",
+      "button": "Diskusi dengan Tim Kami"
+    }
+  },
+  "productsPage": {
+    "hero": {
+      "title": "PRODUK KAMI",
+      "description": "Solusi produk lengkap untuk setiap kebutuhan bisnis Anda, dari otomasi AI hingga pengembangan software custom."
+    },
+    "items": [
+      {
+        "title": "SMART BUSINESS SOLUTION (RASIO AI)",
+        "description": "Produk unggulan dari Rasio AI untuk meningkatkan profitabilitas dan efisiensi operasional secara terukur. Kami membantu Anda mengotomasi proses bisnis yang kompleks melalui analisa data cerdas.",
+        "features": [
+          "AI Chatbot & Marketing Assistant",
+          "Sales Prediction & Data Analyzer",
+          "Smart Automation Workflow",
+          "Real-time Business Dashboard",
+          "Custom Integration API"
+        ],
+        "cta": "Mulai Sekarang",
+        "pricing": "Custom",
+        "color": "#0066FF"
+      },
+      {
+        "title": "ACADEMIC TRANSFORMATION",
+        "description": "Transformasi institusi pendidikan dengan teknologi AI yang dirancang untuk sekolah dan kampus. Membantu meningkatkan kualitas pembelajaran dengan sistem personalisasi dan otomatisasi akademik.",
+        "features": [
+          "AI Learning Assistant & Essay Checker",
+          "Auto Quiz Generator",
+          "Smart LMS & Personalized Engine",
+          "Student Progress Analytics",
+          "Institutional Dashboard"
+        ],
+        "cta": "Lihat Platform",
+        "pricing": "Per Institusi",
+        "color": "#FF6B35"
+      },
+      {
+        "title": "SOCIAL MEDIA MANAGEMENT",
+        "description": "Kelola brand Anda secara profesional di semua platform digital. Strategi konten berbasis data, jadwal posting otomatis, dan laporan performa yang akurat untuk menghasilkan leads terukur.",
+        "features": [
+          "Content Planner Pro & Caption AI",
+          "Auto Scheduler & Insight Analytics",
+          "Ads Performance Tracker",
+          "Competitor Monitoring",
+          "Monthly Performance Report"
+        ],
+        "cta": "Kelola Brand Anda",
+        "pricing": "Bulanan",
+        "color": "#FF69B4"
+      },
+      {
+        "title": "BLOCKCHAIN SOLUTION",
+        "description": "Keamanan transaksi dan transparansi data dengan teknologi blockchain generasi baru. Dari smart contract sampai supply chain — semua tercatat, semua terpercaya, dan aman.",
+        "features": [
+          "Smart Contract & Token Dashboard",
+          "NFT Marketplace System",
+          "Wallet & Supply Chain Integration",
+          "Blockchain Consulting",
+          "Security Audit"
+        ],
+        "cta": "Eksplorasi Solusi",
+        "pricing": "Project-based",
+        "color": "#A3E635"
+      },
+      {
+        "title": "SOFTWARE DEVELOPMENT",
+        "description": "Bangun sistem custom yang sesuai kebutuhan bisnis Anda. Website, aplikasi mobile, CRM, ERP — kami tangani dari nol sampai menjadi sistem manajemen bisnis modern.",
+        "features": [
+          "Website Builder & Mobile App",
+          "CRM System & ERP Dashboard",
+          "API Integration Hub",
+          "Cloud Infrastructure",
+          "Maintenance & Support"
+        ],
+        "cta": "Diskusi Proyek",
+        "pricing": "Custom",
+        "color": "#8B5CF6"
+      }
+    ],
+    "detailTitle": "Detail Produk",
+    "cta": {
+      "title": "Tidak Yakin Produk Mana yang Tepat?",
+      "description": "Konsultasikan kebutuhan bisnis Anda dengan tim kami. Kami akan membantu menemukan solusi yang paling sesuai.",
+      "button": "Konsultasi Gratis"
+    }
+  },
+  "footer": {
+    "description": "Ekosistem teknologi terintegrasi untuk skalakan bisnis Anda dengan AI, software, dan strategi digital masa depan.",
+    "ecosystem": {
+      "title": "Ekosistem",
+      "links": [
+        { "label": "Rasio AI", "href": "/ecosystem" },
+        { "label": "Lambordistudio", "href": "/ecosystem" },
+        { "label": "Lambordi Auto", "href": "/ecosystem" }
+      ]
+    },
+    "services": {
+      "title": "Layanan",
+      "links": [
+        { "label": "Business Intelligence", "href": "/services" },
+        { "label": "Academic Transformation", "href": "/services" },
+        { "label": "Social Media", "href": "/services" },
+        { "label": "Blockchain Solution", "href": "/services" },
+        { "label": "Software Development", "href": "/services" }
+      ]
+    },
+    "company": {
+      "title": "Perusahaan",
+      "links": [
+        { "label": "Tentang Kami", "href": "/about" },
+        { "label": "Produk", "href": "/products" },
+        { "label": "Hubungi Kami", "href": "/contact" }
+      ]
+    },
+    "copyright": "Hak cipta dilindungi.",
+    "privacy": "Kebijakan Privasi",
+    "terms": "Syarat & Ketentuan"
+  },
+  "faqTestimonials": {
+    "faq": {
+      "badge": "FAQ",
+      "title": "Pertanyaan yang Sering Diajukan",
+      "description": "Segala hal yang perlu Anda ketahui tentang platform kami.",
+      "items": [
+        {
+          "id": "1",
+          "title": "Apa yang membuat Origin UI berbeda?",
+          "content": "Origin UI fokus pada pengalaman pengembang dan performa. Dibangun dengan TypeScript, menawarkan keamanan tipe yang sangat baik, mengikuti standar aksesibilitas, dan menyediakan dokumentasi komprehensif dengan pembaruan rutin."
+        },
+        {
+          "id": "2",
+          "title": "Bagaimana cara menyesuaikan komponen?",
+          "content": "Gunakan variabel CSS kami untuk gaya global, atau prop className dan style untuk perubahan khusus komponen. Kami mendukung modul CSS, Tailwind, dan mode gelap secara langsung."
+        },
+        {
+          "id": "3",
+          "title": "Apakah Origin UI dioptimalkan untuk performa?",
+          "content": "Ya, dengan tree-shaking, pemisahan kode, dan overhead runtime minimal. Sebagian besar komponen berukuran di bawah 5KB yang di-gzipped."
+        },
+        {
+          "id": "4",
+          "title": "Seberapa aksesibel komponen-komponennya?",
+          "content": "Semua komponen mengikuti standar WAI-ARIA, menampilkan atribut ARIA yang tepat, navigasi keyboard, dan dukungan pembaca layar. Pengujian rutin memastikan kompatibilitas dengan NVDA, VoiceOver, dan JAWS."
+        }
+      ]
+    },
+    "testimonials": [
+      {
+        "text": "ERP ini merevolusi operasi kami, merampingkan keuangan dan inventaris. Platform berbasis cloud menjaga kami tetap produktif, bahkan dari jarak jauh.",
+        "image": "https://randomuser.me/api/portraits/women/1.jpg",
+        "name": "Briana Patton",
+        "role": "Manajer Operasional"
+      },
+      {
+        "text": "Implementasi ERP ini berjalan lancar dan cepat. Antarmuka yang dapat disesuaikan dan mudah digunakan membuat pelatihan tim menjadi tanpa usaha.",
+        "image": "https://randomuser.me/api/portraits/men/2.jpg",
+        "name": "Bilal Ahmed",
+        "role": "Manajer TI"
+      },
+      {
+        "text": "Tim pendukung sangat luar biasa, memandu kami melalui penyiapan dan memberikan bantuan berkelanjutan, memastikan kepuasan kami.",
+        "image": "https://randomuser.me/api/portraits/women/3.jpg",
+        "name": "Saman Malik",
+        "role": "Pemimpin Dukungan Pelanggan"
+      },
+      {
+        "text": "Integrasi mulus ERP ini meningkatkan operasi dan efisiensi bisnis kami. Sangat merekomendasikan untuk antarmukanya yang intuitif.",
+        "image": "https://randomuser.me/api/portraits/men/4.jpg",
+        "name": "Omar Raza",
+        "role": "CEO"
+      },
+      {
+        "text": "Fitur-fiturnya yang kuat dan dukungan cepat telah mengubah alur kerja kami, membuat kami jauh lebih efisien.",
+        "image": "https://randomuser.me/api/portraits/women/5.jpg",
+        "name": "Zainab Hussain",
+        "role": "Manajer Proyek"
+      },
+      {
+        "text": "Implementasi yang mulus melampaui ekspektasi. Ini merampingkan proses, meningkatkan kinerja bisnis secara keseluruhan.",
+        "image": "https://randomuser.me/api/portraits/women/6.jpg",
+        "name": "Aliza Khan",
+        "role": "Analis Bisnis"
+      },
+      {
+        "text": "Fungsi bisnis kami meningkat dengan desain yang ramah pengguna dan umpan balik pelanggan yang positif.",
+        "image": "https://randomuser.me/api/portraits/men/7.jpg",
+        "name": "Farhan Siddiqui",
+        "role": "Direktur Pemasaran"
+      },
+      {
+        "text": "Mereka memberikan solusi yang melebihi ekspektasi, memahami kebutuhan kami dan meningkatkan operasi kami.",
+        "image": "https://randomuser.me/api/portraits/women/8.jpg",
+        "name": "Sana Sheikh",
+        "role": "Manajer Penjualan"
+      },
+      {
+        "text": "Menggunakan ERP ini, kehadiran online dan konversi kami meningkat secara signifikan, mendongkrak kinerja bisnis.",
+        "image": "https://randomuser.me/api/portraits/men/9.jpg",
+        "name": "Hassan Ali",
+        "role": "Manajer E-commerce"
+      }
+    ]
+  },
+  "trustedClients": {
+    "title": "DIPERCAYA OLEH PEMIMPIN INDUSTRI",
+    "description": "Berkolaborasi dengan perusahaan visioner untuk membangun masa depan."
+  },
+  "ai": {
+    "title": "Lambo AI",
+    "status": "Asisten Aktif",
+    "welcome": "Selamat datang di Lambordi! Saya adalah asisten virtual Anda. Ada yang bisa saya bantu terkait produk atau ekosistem teknologi kami hari ini?",
+    "placeholder": "Ketik pesan Anda...",
+    "footer": "Didukung oleh Lambordi Intelligence",
+    "prompts": {
+      "products": "Apa saja produk Lambordi?",
+      "integration": "Bagaimana cara integrasi AI?",
+      "pillars": "Tentang pilar teknologi",
+      "contact": "Hubungi tim ahli"
+    }
+  },
+  "contactPage": {
+    "title": "Hubungi Kami",
+    "description": "Punya pertanyaan atau ingin mendiskusikan proyek? Hubungi kami melalui formulir di bawah ini, dan tim kami akan membalas Anda melalui WhatsApp.",
+    "info": {
+      "phone": "Telepon / WhatsApp",
+      "email": "Email",
+      "location": "Lokasi"
+    },
+    "form": {
+      "nameLabel": "Nama Anda",
+      "namePlaceholder": "Budi Santoso",
+      "emailLabel": "Alamat Email",
+      "emailPlaceholder": "budi@example.com",
+      "subjectLabel": "Subjek",
+      "subjectPlaceholder": "Apa yang bisa kami bantu?",
+      "messageLabel": "Pesan",
+      "messagePlaceholder": "Ceritakan tentang proyek atau pertanyaan Anda...",
+      "submitButton": "Kirim via WhatsApp"
+    }
+  },
+  "client": {
+    "eyebrow": "Integrasi",
+    "title": "Terhubung Dengan Alat Favorit Anda",
+    "description": "Ekosistem Lambordi dirancang untuk bekerja secara mulus dengan berbagai platform teknologi terkemuka dunia."
+  },
+  "products2": {
+    "items": [
+      {
+        "id": "smart-business",
+        "title": "SMART BUSINESS SOLUTION (RASIO AI)",
+        "description": "Meningkatkan profitabilitas dan efisiensi operasional secara terukur melalui analisa data cerdas."
+      },
+      {
+        "id": "academic-transformation",
+        "title": "ACADEMIC TRANSFORMATION",
+        "description": "Teknologi AI untuk transformasi pendidikan modern dan sistem personalisasi pembelajaran."
+      },
+      {
+        "id": "social-media",
+        "title": "SOCIAL MEDIA MANAGEMENT",
+        "description": "Strategi konten berbasis data dan jadwal posting otomatis untuk branding profesional."
+      },
+      {
+        "id": "creative-studio",
+        "title": "CREATIVE STUDIO & DESIGN",
+        "description": "Produksi aset visual, branding, dan desain kreatif untuk memperkuat identitas brand Anda."
+      },
+      {
+        "id": "blockchain-solution",
+        "title": "BLOCKCHAIN SOLUTION",
+        "description": "Keamanan transaksi dan transparansi data dengan teknologi blockchain generasi baru."
+      },
+      {
+        "id": "software-development",
+        "title": "SOFTWARE DEVELOPMENT",
+        "description": "Membangun ekosistem digital custom (Website & Mobile App) sesuai kebutuhan bisnis Anda."
+      }
+    ]
+  }
+}
+

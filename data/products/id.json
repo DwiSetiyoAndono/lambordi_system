@@ -1,0 +1,52 @@
+[
+  {
+    "id": 1,
+    "name": "AI Automation System",
+    "image": "https://images.unsplash.com/photo-1677442136019-21780ecad995?q=80&w=1600"
+  },
+  {
+    "id": 2,
+    "name": "Cloud Infrastructure",
+    "image": "https://images.unsplash.com/photo-1451187580459-43490279c0fa?q=80&w=1600"
+  },
+  {
+    "id": 3,
+    "name": "Machine Learning Engine",
+    "image": "https://images.unsplash.com/photo-1555949963-aa79dcee981c?q=80&w=1600"
+  },
+  {
+    "id": 4,
+    "name": "Data Analytics Platform",
+    "image": "https://images.unsplash.com/photo-1551288049-bebda4e38f71?q=80&w=1600"
+  },
+  {
+    "id": 5,
+    "name": "Workflow Automation",
+    "image": "https://images.unsplash.com/photo-1518770660439-4636190af475?q=80&w=1600"
+  },
+  {
+    "id": 6,
+    "name": "API Integration",
+    "image": "https://images.unsplash.com/photo-1558494949-ef010cbdcc31?q=80&w=1600"
+  },
+  {
+    "id": 7,
+    "name": "Cloud Storage",
+    "image": "https://images.unsplash.com/photo-1544197150-b99a580bb7a8?q=80&w=1600"
+  },
+  {
+    "id": 8,
+    "name": "AI Chatbot",
+    "image": "https://images.unsplash.com/photo-1676299081847-824916de030a?q=80&w=1600"
+  },
+  {
+    "id": 9,
+    "name": "Automation Tools",
+    "image": "https://images.unsplash.com/photo-1581090700227-1e37b190418e?q=80&w=1600"
+  },
+  {
+    "id": 10,
+    "name": "Big Data Processing",
+    "image": "https://images.unsplash.com/photo-1504384308090-c894fdcc538d?q=80&w=1600"
+  }
+]
